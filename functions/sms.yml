@@ -1,0 +1,13 @@
+SMS:
+    handler: lambdas/sms.hello
+    environment:
+      PHONE_NUMBER: '+923118559375'
+    package:
+      patterns:
+        - '!**'  # Exclude everything first
+        - 'Lambdas/sms.js'  # Then include what we need
+    events:
+      - http:
+          path: /sms
+          method: get
+          private: false

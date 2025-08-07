@@ -1,0 +1,14 @@
+hello:
+    handler: lambdas/handler.hello
+    environment:
+      BUCKET_NAME: !Ref MyS3Bucket
+      USER_TABLE: !Ref UserTable
+    package:
+      patterns:
+        - '!**'  # Exclude everything first
+        - 'Lambdas/handler.js'  # Then include what we need
+    events:
+      - http:
+          path: /
+          method: get
+          private: true

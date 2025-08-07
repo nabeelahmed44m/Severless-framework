@@ -1,0 +1,4 @@
+Outputs:
+  S3BucketURL:
+    Description: "S3 Bucket URL"
+    Value: !Sub "https://${MyS3Bucket}.s3.${AWS::Region}.amazonaws.com"

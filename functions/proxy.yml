@@ -1,0 +1,14 @@
+proxy:
+    handler: lambdas/proxy.hello
+    events:
+      - http:
+            path: nabeelahmed/api/{proxy+}
+            method: any
+            cors: true
+            private: true
+            integration: http-proxy
+            request:
+              uri: https://official-joke-api.appspot.com/{proxy}
+              parameters:
+                paths: 
+                  proxy: true

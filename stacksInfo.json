@@ -1,0 +1,59 @@
+{
+    "Stacks": [
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:539825460331:stack/myserverlessProject-dev/003e20f0-72c9-11f0-a20e-0affdca50c5d",
+            "StackName": "myserverlessProject-dev",
+            "Description": "The AWS CloudFormation template for this Serverless application",
+            "CreationTime": "2025-08-06T13:26:46.767000+00:00",
+            "LastUpdatedTime": "2025-08-06T17:22:04.689000+00:00",
+            "RollbackConfiguration": {},
+            "StackStatus": "UPDATE_COMPLETE",
+            "DisableRollback": false,
+            "NotificationARNs": [],
+            "Capabilities": [
+                "CAPABILITY_IAM",
+                "CAPABILITY_NAMED_IAM"
+            ],
+            "Outputs": [
+                {
+                    "OutputKey": "HelloLambdaFunctionQualifiedArn",
+                    "OutputValue": "arn:aws:lambda:us-east-1:539825460331:function:myserverlessProject-dev-hello:14",
+                    "Description": "Current Lambda function version",
+                    "ExportName": "sls-myserverlessProject-dev-HelloLambdaFunctionQualifiedArn"
+                },
+                {
+                    "OutputKey": "HttpApiId",
+                    "OutputValue": "idrddlor88",
+                    "Description": "Id of the HTTP API",
+                    "ExportName": "sls-myserverlessProject-dev-HttpApiId"
+                },
+                {
+                    "OutputKey": "ServerlessDeploymentBucketName",
+                    "OutputValue": "serverless-framework-deployments-us-east-1-aa057a7c-011b",
+                    "ExportName": "sls-myserverlessProject-dev-ServerlessDeploymentBucketName"
+                },
+                {
+                    "OutputKey": "HttpApiUrl",
+                    "OutputValue": "https://idrddlor88.execute-api.us-east-1.amazonaws.com",
+                    "Description": "URL of the HTTP API",
+                    "ExportName": "sls-myserverlessProject-dev-HttpApiUrl"
+                },
+                {
+                    "OutputKey": "S3BucketURL",
+                    "OutputValue": "https://my-serverless-bucket-us-east-1-1029384756.s3.us-east-1.amazonaws.com",
+                    "Description": "S3 Bucket URL"
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "STAGE",
+                    "Value": "dev"
+                }
+            ],
+            "EnableTerminationProtection": false,
+            "DriftInformation": {
+                "StackDriftStatus": "NOT_CHECKED"
+            }
+        }
+    ]
+}

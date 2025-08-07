@@ -1,0 +1,28 @@
+iam:
+    role:
+      statements:
+        - Effect: Allow
+          Action:
+            - s3:ListBucket
+            - s3:GetObject
+          Resource:
+            - !GetAtt MyS3Bucket.Arn
+            - !Sub "${MyS3Bucket.Arn}/*"
+        - Effect: Allow
+          Action:
+            - dynamodb:*
+          Resource: '*'
+        - Effect: Allow
+          Action:
+            - ses:SendEmail
+            - ses:SendRawEmail
+          Resource: '*'
+        - Effect: Allow
+          Action:
+            - sns:Publish
+            - sns:SetSMSAttributes
+            - sns:GetSMSAttributes
+            - sns:CreateSMSSandboxPhoneNumber
+            - sns:VerifySMSSandboxPhoneNumber
+            - sns:GetSMSSandboxAccountStatus
+          Resource: '*'

@@ -1,0 +1,10 @@
+apiGateway:
+    apiKeys:
+      - myApiKey
+    usagePlan:
+      quota:
+        limit: 1000
+        period: MONTH
+      throttle:
+        rateLimit: 10
+        burstLimit: 20

@@ -1,0 +1,11 @@
+Email:
+    handler: lambdas/email.hello
+    package:
+      patterns:
+        - '!**'  # Exclude everything first
+        - 'Lambdas/email.js'  # Then include what we need
+    events:
+      - http:
+          path: /email
+          method: get
+          private: false

@@ -1,0 +1,33 @@
+# "service" is the name of this project. This will also be added to your AWS resource names.
+service: myserverlessProject
+
+provider:
+  name: aws
+  runtime: nodejs20.x
+  region: us-east-1
+  apiGateway: ${file(config/apikeys.yml):apiGateway}
+  iam: ${file(config/iamrole.yml):iam}
+  
+
+plugins:
+  # - serverless-s3-sync
+
+custom: ${file(config/custom.yml):custom}
+      
+package:
+  individually: true 
+  
+functions:
+  hello: ${file(functions/hello.yml):hello}
+  proxy: ${file(functions/proxy.yml):proxy}
+  Email: ${file(functions/email.yml):Email}
+  SMS:   ${file(functions/sms.yml):SMS}
+
+resources:
+  Resources:
+    MyS3Bucket: ${file(Resources/S3.yml):MyS3Bucket}
+    UserTable: ${file(Resources/dynamodb.yml):UserTable}
+
+  Outputs: ${file(outputs/outputs.yml):Outputs}
+
+

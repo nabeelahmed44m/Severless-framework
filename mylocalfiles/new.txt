@@ -1,0 +1,1 @@
+hello this is lambda from local files
